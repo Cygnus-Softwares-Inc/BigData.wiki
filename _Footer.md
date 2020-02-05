@@ -9,16 +9,4 @@ info@cygnussoftwares.com<br>
 **United States** <br>
 109 East 17th Street,<br>
 Suite # 44,<br>
-Cheyenne, WY 82001<br>          
-
-
-**India**<br>
-#24, Vimal Nagar, <br>
-Vadavalli, <br>
-Coimbatore-641041. <br>
-
-
-
-
-
-
+Cheyenne, WY 82001<br> 
