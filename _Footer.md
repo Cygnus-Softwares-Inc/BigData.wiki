@@ -1,5 +1,4 @@
 Contact Us<br>
-+1 (720)-324-7724 | (720)-204-1891<br>
 support@cygnussoftwares.com<br>
 info@cygnussoftwares.com<br>
 [http://www.cygnussoftwares.com/](http://www.cygnussoftwares.com/)
